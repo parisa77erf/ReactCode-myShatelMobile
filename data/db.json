@@ -1,0 +1,44 @@
+{
+    "trafic":{
+        "status":true,
+        "data":[
+            {
+                "id":1,
+                "name":"پریسا",
+                "etebareHesab":40000,
+                "number":"9981511730",
+                "RealInternet":350,
+                "RealCall":3000,
+                "RealSmsIn":1000,
+                "RealSmsOut":1000,
+                "internet":289,
+                "call":1405,
+                "smsIn":825,
+                 "smsOut":900,
+                 "remaining":6785,
+                 "remainingIn":18388,
+                 "remainingBase":27282
+
+ 
+
+            },
+            {
+                "id":2,
+                "name":"لیلا",
+                "etebareHesab":20000,
+                "number":"9981511730",
+                "RealInternet":175,
+                "RealCall":1500,
+                "RealSmsIn":500,
+                "RealSmsOut":500,
+                "internet":145,
+                "call":702,
+                "smsIn":412,
+                 "smsOut":450,
+                 "remaining":3392,
+                 "remainingIn":9194,
+                 "remainingBase":13641
+            }
+        ]
+    }
+}
